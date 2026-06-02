@@ -348,10 +348,3 @@ main ul.kontainerbiodatadasar li ol.listbiodatafoto li img {
     box-shadow: none;
     border: none;
 }
-
-img {
-    max-width: 100%;
-    height: auto;
-    display: block;
-    margin: 10px 0;
-}
